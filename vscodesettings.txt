@@ -1,0 +1,16 @@
+ Volume in drive C is GIT
+ Volume Serial Number is 4087-6F1C
+
+ Directory of C:\Users\Sanda\AppData\Roaming\Code\User
+
+11/24/2026  02:10 PM    <DIR>          .
+11/24/2026  02:12 PM    <DIR>          ..
+11/24/2026  10:51 AM                 2 chatLanguageModels.json
+11/24/2026  02:12 PM    <DIR>          globalStorage
+11/24/2026  02:09 PM    <DIR>          History
+11/24/2026  12:52 PM               238 settings.json
+11/24/2026  10:51 AM    <DIR>          snippets
+11/24/2026  02:10 PM             1,440 tasks.json
+11/24/2026  02:02 PM    <DIR>          workspaceStorage
+               3 File(s)          1,680 bytes
+               6 Dir(s)  417,345,855,488 bytes free

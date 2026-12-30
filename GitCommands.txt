@@ -1,0 +1,108 @@
+git config --global user.email "<email.id>"
+git config --global user.name  "<username>"
+git config --list
+git init
+git status
+git config --global alias.i  init
+git add <filename>
+git add .
+git commit -m "commit comment"
+
+
+git clone "https://github.com/......"
+git checkout -b <new branch name>
+git switch <branch_name> (and make changes in that branch)
+git push <remote>  <branch_name> (git push origin branch_name)
+git pull
+git show
+git branch -d <branch_name>
+git push --delete origin <branch_name)
+git remote add origin https://github.com/.......
+
+
+=======================================================================
+git config --global user.email dummypiece1111@gmail.com
+git config --global user.name Himani092026
+git config --list
+=======================================================================
+
+(I)	CREATE A REPOSITORY IN LOCAL COMPUTER				OK
+
+mkdir  git-practice
+cd git-practice
+git init
+create some files (eg: hello.md, program.c README.md)
+git add .
+git commit -m "commit message"
+
+git status (use this command wherever required to check the status at that stage)
+
+------------------------------------------------------------------------------------
+
+
+
+(II)	CREATE A REPOSITORY IN WEB, FOLLOWING ON WEB SCREEN INSTRUCTIONS
+	(a) 	A BAREBONE REPOSITORY CONTAINING NO FILES AT ALL
+	(B)	A REPOSITORY WITH FILES ADDED (CREATED IN WEBPAGE ITSELF OR ADDING FROM LOCAL COMPUTER)
+	
+------------------------------------------------------------------------------------
+
+
+(1)	ADDING FILES TO AN EXISTING REPOSITORY HAVING SOME FILES (0 OR MORE)  FROM LOCAL FOLDER   OK
+
+click add file
+click upload file
+click choose your file and then select the files from local folder
+
+------------------------------------------------------------------------------------
+
+
+
+
+
+(1)	ADDING FILES TO A BAREBONE REPOSITORY (Having no file at all)		OK
+Follow Quick setup guide (follow the instructions given)
+create a new repository on the command line
+
+create files in a local folder
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPOSITORYNAMR
+					(similar to: git clone https://github.com/Himani092026/RepositoryWithoutFiles.git)
+git push -u origin main
+
+
+
+
+
+(3)	MAKING CHANGES BY ADDING MORE FILES AND EDITING EXISTING FILES ALREADY IN THE REPOSITORY
+	(a) Copy <code> from the repository
+	(b) in the local folder :		git clone https://github.com/USERNAME/REPOSITORYNAME (git clone <copied link>)
+	(c) move into the repository folder :		cd foldername
+	(d) create a new branch :		git checkout -b <branchname>
+						("git branch" command will list of existing branches)
+						(git switch <branchname> will allow you to move to a branch)
+	(e) edit the files and/or add more files
+	(f) git add .
+	(g) git commit -m "a message for committing"
+	(h)	git push origin branchname	(git push <origin>  <branchname>)
+	(i)	go to repository in the web and click "Compare & pull request" and follow the instructions
+	
+	TO MERGE THE CHANGES ON OUR LOCAL COPY AFTER THOSE UPDATES
+	(j)	git switch main
+	(k)	git pull
+			git show (if requited to see all the history)
+	(l)	git branch -d <branchname> (to delete local branch)
+	(m)	git push --delete origin <branchname> to delete the branch  in GitHub
+	
+	STEPS INVOLDED IN EXECUTING ABOVE (GITHUB FLOW)
+		(1)	git clone
+		(2)	git checkout -b newbranch
+		(3)	git add
+		(4)	git commit -m "message"
+		(5)	git push
+		(6)	open a PR (pull request)
+		(7)	merge PR & delete branch
+
